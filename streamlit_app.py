@@ -13,7 +13,7 @@ st.markdown(
     "For complete tables with a source on every value, use Deep Search at [specstream.ai](https://specstream.ai)."
 )
 
-key = st.text_input("Your SpecStream API key", type="password", help="New accounts start with $10 of credit at specstream.ai")
+key = st.text_input("Your SpecStream API key", type="password", help="New accounts start with $2 of credit at specstream.ai")
 question = st.text_input("Question", "When was the Python programming language first released?")
 
 if st.button("Search") and key and question:
